@@ -1,0 +1,30 @@
+# Obsidian 工作区和缓存
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/cache
+.obsidian/appcache
+.obsidian/graph.json
+.obsidian/history
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# 大文件附件（按需选择是否保留）
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.mov
+*.mp4
+*.mp3
+
+# 笔记软件备份
+*.backup
